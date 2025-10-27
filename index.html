@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Robin Hood</title>
+    <link rel="stylesheet" href="robin.css" />
+  </head>
+  <style>
+    @media (max-width: 768px) {
+
+  .navbar {
+    padding: 10px 15px;
+    justify-content: space-between;
+  }
+
+  #mid-nav {
+    display: none;
+  }
+
+  .nav-buttons {
+    position: static;
+    display: flex;
+    gap: 10px;
+  }
+
+  .login, .signup {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+  .goldpara,
+  .greenpara,
+  .para,
+  .blackpara,
+  .hipara {
+    font-size: 2rem;
+    line-height: 1.2;
+    padding-right: 0 !important;
+  }
+
+  .desc,
+  .whitedesc,
+  .whitedesc1,
+  .blackp {
+    font-size: 15px;
+  }
+
+  
+  .hero-content,
+  .hero-content1 {
+    padding: 0 20px;
+    text-align: left;
+  }
+
+
+  .gold-text {
+    left: 5%;
+    width: 90%;
+    text-align: center;
+  }
+
+
+  .strategieslogo {
+    padding-right: 0;
+    width: 160px;
+  }
+
+
+  .card_5 {
+    height: auto;
+    padding: 50px 20px;
+  }
+
+  .icons-container,
+  .icons-container2 {
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 40px;
+  }
+
+  .card_6 {
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .card_6-content {
+    position: static;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .card_6-content h1 {
+    font-size: 2rem;
+  }
+
+  .card_6-content p,
+  .card_6-content a {
+    left: auto;
+  }
+
+  #card6 {
+    position: static;
+    width: 85%;
+    max-width: 350px;
+    margin: 20px auto 0 auto;
+    transform: none;
+  }
+
+
+  .card_7 {
+    height: auto;
+    position: relative;
+  }
+
+  #video2 {
+    height: 250px;
+    object-fit: cover;
+  }
+
+  .card_7-content {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+  }
+
+  .card_7-content h1 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+  }
+}
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500; 600;700;800&display=swap');
+@import url('https://db.onlinewebfonts.com/c/0bb7d8838e26b1174a331afdbe0022e3?family=Test+Martina+Plantijn');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html, body {
+    max-width: 100%;
+    overflow: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar, 
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.nav-buttons{
+    position: relative;
+    left: 20rem;
+    top: 5px;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-bottom: 1px solid white;
+    display: flex;
+    background-color: black;
+}
+#mid-nav{
+   margin-top: 0.7rem;
+}
+.logo{
+    height: 60px;
+    width: auto;
+    background-color: black;
+    margin-right: auto;
+}
+.background {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+.backvideo{     
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.lowbackvideo{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.lowback{     
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; 
+}
+.lang{
+    background-color: transparent;
+    color: white;
+    padding: 10px 25px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 20px;
+    border: none;
+}
+.lang:hover{
+    transform: scale(1.1);
+    color: #8fef00;
+}
+.navtxt{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.navtxt:hover{
+    color: #8fef00;
+    transform: scale(1.1);
+}
+.signup{
+     background-color: #8fef00;
+    color: #000000;
+    padding: 12px 29px;
+    border-radius: 30px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 20px;
+    
+}
+.signup:hover{
+    transform: scale(1.1);
+}
+.login{
+    background-color: black;
+    color: #8fef00;
+    padding: 12px 29px;
+    border: 2px solid #8fef00;
+    border-radius: 30px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 20px;
+}
+.login:hover{
+    transform: scale(1.1);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgb(0, 0, 0); 
+    z-index: 1000;
+}
+/* .nav li a{
+
+} */
+.gold-text {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: #d4af37;
+    max-width: 500px;    
+}
+.date {
+    font-size: 16px;
+    color: white;
+    margin-bottom: 10px;
+}
+.goldpara {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin: 0 0 20px 0;
+    font-weight: 700;
+}
+.greenpara {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin: 0 0 20px 0;
+    font-weight: 700;
+    color: #8fef00;
+}
+.blackpara {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin: 0 0 20px 0;
+    font-weight: 500;
+    color: black;
+    font-family:  'Google Sans', 'Arial', sans-serif;
+}
+.para{
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin: 0 0 20px 0;
+    font-weight: 700;
+    color: white;
+}
+.hipara{
+    font-size: 3.5rem;
+    line-height: 1.2;
+    padding-right: 500px;
+    font-weight: 650;
+    color: white;
+    padding-bottom: 20px;
+}
+.desc {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+.whitedesc {
+    font-size: 19px;
+    color: white;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    font-family:  'Google Sans', 'Arial', sans-serif;
+    padding-bottom: 20px;
+}
+.whitedesc1{
+    font-size: 19px;
+    color: white;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    font-family:  'Google Sans', 'Arial', sans-serif;
+    padding-bottom: 20px;
+}
+.blackp {
+    font-size: 19px;
+    color: black;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    font-family:  'Google Sans', 'Arial', sans-serif;
+}
+.gold-btn {
+  background-color: white;
+    color: black;
+    padding: 15px 32px;
+    border-radius: 30px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 20px;
+}
+.gold-btn:hover {
+    transform: scale(1.1);
+}
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;   
+    background-repeat: no-repeat;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.hero-content  {
+    padding-left: 500px; 
+}
+.hero-content1  {
+    padding-left: 400px;
+}
+.learn-btn {
+    background-color: #8fef00;
+    color: black;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.learn-btn:hover {
+    transform: scale(1.1);
+}
+.learn-btn5 {
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.learn-btn5:hover {
+    transform: scale(1.1);
+}
+.learn-btn4 {
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    position:absolute;
+    top: 12rem;
+    left: 6rem;
+}
+.learn-btn4:hover {
+    transform: scale(1.1);
+}
+.strategieslogo{
+    height: 169px;
+    width: auto;
+    background-color: none;
+    padding-right: 1000px;
+}
+.end{
+    padding-top: 120px;
+}
+.card_5 {
+  width: 100%;
+  height: 1200px;
+  background-color: #1C180D;
+  color: #ffffff;
+  text-align: center;
+  padding: 100px 0;
+  font-family: 'Poppins', sans-serif;
+}
+.card_5 h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.learn-btn6 {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1.5px solid #ffffff;
+  border-radius: 25px;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.3s ease;
+}
+.learn-btn6:hover {
+  background-color: #ffffff;
+  color: #000000;
+  transform: scale(1.1);
+}
+.icons-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 70px;
+  margin-top: 80px;
+}
+.icons-container2 {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 70px;
+  margin-top: 80px;
+}   
+
+ .card_6 {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: #8fef00;
+  background-size: cover;
+  overflow: hidden;
+}
+#card6{
+    width: 500px;
+    bottom: 0;
+    position: absolute;      
+    left: 50%;                
+    transform: translateX(-50%);              
+    height: auto;             
+}
+.card_6-content{
+    position: absolute;
+    left: 30rem;
+    top: 2rem;
+    color: #cccccc; 
+}
+.card_6-content h1{
+    font-size: 52px;
+    font-weight: 400;
+    color: #110E08;
+    font-family : Phonic, Helvetica, system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+
+}
+
+.card_6-content p{
+    color: #110E08;
+    font-size: 16px;
+    font-family:Phonic, Helvetica, system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif ;
+    font-weight: 400;
+    position: relative;
+    left: 4rem;
+}
+.card_6-content a{
+    text-decoration: none;
+    border-radius: 36px;
+    background-color:#110E08;
+    color: #FFF;
+    display: inline-flex;
+    height: 44px;
+    align-items: center;
+    padding: 0px 32px;
+    cursor: pointer;
+    position: relative;
+    left: 6rem;
+    margin: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif ;
+   
+}
+.card_7{
+    position: relative;
+    width: 100%;
+    height: 780px;
+}
+#video2{
+    width: 100%;
+}
+.card_7-content{
+    position: absolute;
+    left: 26rem;
+    top: 15rem;
+    color: #cccccc;
+    text-align: center;
+}
+.card_7-content h1{
+    font-size: 72px;
+    font-weight: 400;
+    letter-spacing: -1px;
+    line-height: 78px;
+    color: #FFF;
+    
+}
+.card_7-content a{
+    text-decoration: none;
+    border-radius: 35px;
+    background-color: #8fef00;
+    height: 44px;
+    padding: 0px 32px;
+    align-items: center;
+    display: inline-flex;
+    color: #000000;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+#card6, .lastblock img {
+  width: 500px;
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);}
+
+  </style>
+  <body>
+    <header class="main-header">
+      <nav>
+        <div class="navbar">
+          <a href="https://robinhood.com/us/en/">
+            <img
+              src="https://i.ibb.co/mCt1SQCQ/Airbrush-Image-Enhancer-1761054295772-removebg-preview.png"
+              alt="Robinhood Logo"
+              class="logo"
+            />
+          </a>
+          <div id="mid-nav">
+             <select class="lang">
+            <option>what we offer</option>
+            <option>Invest</option>
+            <option>Crypto</option>
+            <option>Retirement</option>
+            <option>Options</option>
+            <option>Futures</option>
+            <option>Trading</option>
+            <option>Banking</option>
+            </option>Credit Card</option>
+            <option>Social</option>
+            <option>Ventures</option>
+          </select>
+                <a href="#" class="navtxt">Strategies</a>
+                <a href="#" class="navtxt">Gold</a>
+                <a href="#" class="navtxt">Legend</a>
+                <a href="#" class="navtxt">Learn</a>
+                <a href="#" class="navtxt">Support</a> 
+          <select class="lang">
+            <option>US</option>
+            <option>UK</option>
+            <option>EU</option>
+          </select>
+          </div>
+
+          
+          <div class="nav-buttons">
+            <button class="login">Login</button>
+            <button class="signup">Sign Up</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section class="background">
+  <div class="toggle"></div>
+  <video autoplay muted  class="backvideo">
+    <source
+      src="https://videos.ctfassets.net/ilblxxee70tt/dRqnAiJNys5Foa8yLZc9l/bc5c73d75c29fc28a7602034b1870d73/2560x1080_v3.webm"
+      type="video/webm"
+    />
+  </video>
+   <div class="gold-text">
+    <p class="date">October 14-27</p>
+    <h1 class="goldpara">A million reasons<br>to go Gold</h1>
+    <p class="desc">Your piece of $1,000,000 is waiting to claim. Only with Robinhood Gold ($5/month).</p>
+    <button class="gold-btn">Go Gold</button>
+  </div>
+</section>
+
+<section class="hero" style="background-image: url('https://images.ctfassets.net/ilblxxee70tt/72AW6WOPCImTemmsfDxVFk/276b95a7314a0d484a27f3f51cc47a82/web_homepage_investing_2.jpeg'); height: 100vh; background-size: cover; background-position: center;">
+  <div class="hero-content">
+    <h1 class="greenpara">Intuitive trading tools</h1>
+    <h1 class="para">Build your strategy<br>and track market<br>trends, seamlessly</h1>
+    <p class="desc">Trade stocks, options, crypto, and more on<br>Robinhood Legend and the Robinhood app.</p>
+    <button class="learn-btn">Learn more</button>
+  </div>
+</section>
+
+<section class="hero" style="background-image: url('https://images.ctfassets.net/ilblxxee70tt/1yBfcc0Y35v8vHS6eUXWMR/5ba2fd65e0cc48044084099e57625f94/web_crypto_hero.jpg'); height: 100vh; background-size: cover; background-position: center;">
+  <div class="hero-content">
+    <h1 class="blackpara">Get started with<br>Robinhood Crypto<br>Trade crypto 24/7</h1>
+    <p class="blackp">Start with as little as $1. Buy, sell, and transfer BTC, ETH,<br>XRP, SOL, DOGE, SHIB, and more.</p>
+    <button class="learn-btn5">Learn more</button>
+  </div>
+</section>
+
+<section class="hero" style="background-image: url('https://images.ctfassets.net/ilblxxee70tt/2IeGSELP82mOWLNZHSE5R5/2dd98fffc51573df6d68de384a175435/RH25_Strategiespromo_wide_homepage_hero.jpeg'); height: 100vh; background-size: cover; background-position: center;">
+  <div class="hero-content1">
+    <img
+            src="https://i.ibb.co/TM2Vqz7G/Screenshot-2025-10-21-190510-removebg-preview.png"
+            alt="Strategies Logo"
+            class="strategieslogo"
+            /><br>
+    <h1 class="hipara">Your portfolio, handled <br>by the pros</h1>
+    <p class="whitedesc">Get timely market insights with an expert-managed portfolio<br>that proactively adjusts your investments. Robinhood Gold<br>members get zero management fees on every dollar over<br>$100K.</p>
+  <p class="whitedesc1">Terms apply. Gold subscription $5/month.</p>
+  <button class="learn-btn">Explore Strategies now</button>
+  <p class="end">For illustrative purposes only. Portfolio management offered through Robinhood<br>Asset Management (“Robinhood Strategies”), an SEC-registered investment<br>advisor. Gold membership is offered by Robinhood Gold, LLC.</p>
+  </div>
+</section><div class="lowbackvideo">
+<video autoplay muted loop class="lowback">
+<source 
+src="https://videos.ctfassets.net/ilblxxee70tt/3r1UZhjsj4AexVmCH9hrfH/1e7b93b16249b7ef73025a31d4cfae38/Dotcom_NewGeneration_Animation_WEB.webm" 
+type="video/webm">
+</video></div>
+<section class="card_5">
+        <h2>Robinhood Protection Guarantee</h2>
+        <button class="learn-btn6">Learn more about our commitments</button>
+        <div class="icons-container">
+            <div class="icon-card_1">
+                <img src="https://images.ctfassets.net/ilblxxee70tt/4eSlnvgaWAu2jaCVAyRcrY/602aa63fb17d4448ef651bd2944e963a/illo_secure.svg" alt="">
+                <p>We work hard to keep your data safe and secure.</p>
+            </div>
+            <div class="icon-card_2">
+                <img src="https://images.ctfassets.net/ilblxxee70tt/DwoUYJLid0EWhDOJPjFYN/673186170fb52deebdfaeb3691a28cac/illo_protect.svg" alt="">
+                <p>We protect your account from unauthorized activity.</p>
+            </div></div><div class="icons-container2">
+            <div class="icon-card_3">
+                <img src="https://images.ctfassets.net/ilblxxee70tt/2KMkk3plAKjRG2fPBI69a1/18a5f48bbf278bc91008f6904096b559/illo_multi-factor.svg" alt="">
+                <p>We provide multi-factor authentication on all accounts.</p>
+            </div>
+            <div class="icon-card_4">
+                <img src="https://images.ctfassets.net/ilblxxee70tt/4u2J3HEANe8rXfdytWGpAC/72bd780bca181f59b40dcf8c51f0e996/illo_247.svg" alt="">
+                <p>We’ve got your back. We’re available to you 24/7.</p>
+            </div>
+        </div>
+    </section>
+     <div class="card_6">
+        <img src="https://images.ctfassets.net/ilblxxee70tt/PKdx5QPF2hxl9vcbxm55W/b1942354f732fbb69a019c53c73bf46b/homepage_learn_phone_2x.png" alt="" id="card6">
+        <div class="card_6-content">
+            <h1>Become a better investor<br> on the go, right in the app</h1>
+            <p>Here's a preview of the things you can learn when you sign up.</p>
+            <button class="learn-btn4">Sign up to access Robinhood Learn</button>
+        </div>
+    </div>
+    <div class="card_7">
+       <video  autoplay muted loop  id="video2">
+            <source src="https://videos.ctfassets.net/ilblxxee70tt/3r1UZhjsj4AexVmCH9hrfH/1e7b93b16249b7ef73025a31d4cfae38/Dotcom_NewGeneration_Animation_WEB.webm" type="video/webm">
+        </video>
+        <div class="card_7-content">
+            <h1>Join a new generation<br> of investors</h1>
+            <button class="learn-btn">Get started</button>
+
+        </div><section >
+<div class="lastblock">
+        </div>
+        </section>
+  </body>
+</html>
